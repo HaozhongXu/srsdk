@@ -1,0 +1,6 @@
+config RPMSG_ENABLED
+    bool "RPMSG_ENABLED"
+    depends on MODULE_RPMSG_MNG_ENABLED
+    default y
+    help
+        Enable RPMSG module
