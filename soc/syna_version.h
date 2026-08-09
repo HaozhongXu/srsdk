@@ -26,7 +26,7 @@ extern "C" {
 *******************************************************************************/
 
 #define SDK_VER_MAJOR                       (1)
-#define SDK_VER_MINOR                       (5)
+#define SDK_VER_MINOR                       (6)
 #define SDK_VER_REVISION                    (0)
 
 /**
