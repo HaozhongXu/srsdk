@@ -7,5 +7,6 @@ config BOARD
             3. SL2610_RDK
             4. SL2610_PEK
             5. SL2610_CORALBOARD
+            6. SL2619_MINIBOARD
 
 rsource "./*/kconfig"

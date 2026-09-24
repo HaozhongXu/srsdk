@@ -1,0 +1,7 @@
+if BOARD = "sl2619_miniboard" || BOARD = "SL2619_MINIBOARD"
+
+config BOARD_SL2619_MINIBOARD
+    bool
+    default y
+
+endif
