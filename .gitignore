@@ -1,0 +1,46 @@
+# Local Kconfig output
+/.config
+/.config.old
+/examples/system_manager/.config
+/examples/system_manager/.config.old
+
+# Generated build trees and SDK installation copies
+/build/
+/install/
+/prebuilds/
+/examples/system_manager/build/
+/examples/system_manager/install/
+/examples/system_manager/prebuilds/
+__pycache__/
+
+# Bootloader and System Manager firmware from the build
+/out/**
+!/out/*bootloader*/
+!/out/*bootloader*/*/
+!/out/*bootloader*/*/*bootloader*.elf
+!/out/*bootloader*/*/*bootloader*.bin
+
+/examples/system_manager/out/**
+!/examples/system_manager/out/*cm52_fw*/
+!/examples/system_manager/out/*cm52_fw*/*/
+!/examples/system_manager/out/*cm52_fw*/*/*.elf
+!/examples/system_manager/out/*cm52_fw*/*/*.bin
+
+# Bootloader and CM52 binaries consumed by the image generator
+!/examples/system_manager/out/syna_bin/
+!/examples/system_manager/out/syna_bin/*_bootloader_output.bin
+!/examples/system_manager/out/syna_bin/*_bootloader_extras.bin
+!/examples/system_manager/out/syna_bin/*_cm52_fw_output.bin
+!/examples/system_manager/out/syna_bin/*_cm52_fw_extras.bin
+
+# Packaged flash images
+!/examples/system_manager/out/image/
+!/examples/system_manager/out/image/eMMCimg/
+!/examples/system_manager/out/image/eMMCimg/preboot.subimg.gz
+!/examples/system_manager/out/image/eMMCimg/sysmgr.subimg.gz
+!/examples/system_manager/out/image/eMMCimg/gpt.bin
+!/examples/system_manager/out/image/USBimg/
+!/examples/system_manager/out/image/USBimg/m52bl.bin
+!/examples/system_manager/out/image/USBimg/sysmgr.subimg
+!/examples/system_manager/out/image/XSPIimg/
+!/examples/system_manager/out/image/XSPIimg/spi.bin
